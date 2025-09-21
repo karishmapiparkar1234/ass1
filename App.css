@@ -1,0 +1,27 @@
+.App {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.controls {
+  margin-bottom: 15px;
+}
+
+.controls input {
+  width: 60px;
+  margin-left: 10px;
+}
+
+.controls button {
+  margin-left: 10px;
+}
+
+.grid {
+  margin-top: 20px;
+}
+
+.cell {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #ddd;
+}
